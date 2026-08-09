@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ashif KC — Students' Attitude About Entrepreneurship | Research</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1B2A4A; --navy-deep:#131f38; --royal:#2E5CB8; --emerald:#0F9D58;
+    --paper:#F8F7F3; --paper-line:#E4E2D8; --ink:#232A38; --ink-soft:#5B6472;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:'Inter',sans-serif; background:var(--paper); color:var(--ink); line-height:1.6; -webkit-font-smoothing:antialiased;}
+  a{color:inherit; text-decoration:none;}
+  .wrap{max-width:900px; margin:0 auto; padding:0 32px;}
+  .mono{font-family:'IBM Plex Mono',monospace;}
+
+  header.nav{background:var(--navy); border-bottom:1px solid rgba(255,255,255,0.08);}
+  .nav-inner{display:flex; align-items:center; justify-content:space-between; max-width:900px; margin:0 auto; padding:16px 32px;}
+  .brand{color:#fff; font-family:'Fraunces',serif; font-weight:600; font-size:1.02rem;}
+  .brand .acct-code{color:var(--emerald); font-family:'IBM Plex Mono',monospace; font-size:0.68rem; display:block; letter-spacing:0.14em; opacity:0.85; margin-top:2px;}
+  .back-link{color:#C7D0E0; font-family:'IBM Plex Mono',monospace; font-size:0.78rem; border-bottom:1px solid transparent; transition:color .2s ease, border-color .2s ease;}
+  .back-link:hover{color:#fff; border-color:var(--emerald);}
+
+  .hero{background:linear-gradient(180deg, var(--navy) 0%, var(--navy-deep) 100%); color:#fff; padding:56px 0;}
+  .doc-label{font-family:'IBM Plex Mono',monospace; font-size:0.72rem; letter-spacing:0.2em; color:var(--emerald); text-transform:uppercase; margin-bottom:16px; display:block;}
+  .hero h1{font-family:'Fraunces',serif; font-weight:600; font-size:clamp(1.5rem,3.4vw,2rem); line-height:1.25; margin-bottom:10px;}
+  .hero .org{font-size:1rem; color:var(--emerald); font-weight:600; margin-bottom:4px;}
+  .hero .meta{font-family:'IBM Plex Mono',monospace; font-size:0.82rem; color:#9FAAC0;}
+
+  main{padding:56px 0 90px;}
+  .eyebrow{font-family:'IBM Plex Mono',monospace; font-size:0.72rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--royal); margin-bottom:10px; display:block;}
+  h2.sec-title{font-family:'Fraunces',serif; font-weight:600; font-size:1.4rem; color:var(--navy); margin-bottom:8px;}
+  .sec-rule{height:1px; background:var(--paper-line); margin:18px 0 26px;}
+  section.block{margin-bottom:48px;}
+  p.body-p{color:var(--ink-soft); font-size:0.95rem; margin-bottom:14px; max-width:70ch;}
+  ul.obj-list{padding-left:20px; color:var(--ink-soft); font-size:0.93rem;}
+  ul.obj-list li{margin-bottom:8px;}
+
+  .limitation{background:#FDECEA; border-radius:6px; padding:14px 20px; font-size:0.86rem; color:#a13c28; margin-top:8px;}
+
+  table.fin{width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--paper-line); font-size:0.86rem; margin-bottom:20px;}
+  table.fin th{background:var(--navy); color:#fff; text-align:left; padding:10px 14px; font-family:'IBM Plex Mono',monospace; font-size:0.7rem; letter-spacing:0.03em; text-transform:uppercase;}
+  table.fin td{padding:9px 14px; border-top:1px solid var(--paper-line); color:var(--ink-soft);}
+
+  .finding-card{background:#fff; border:1px solid var(--paper-line); border-left:3px solid var(--royal); padding:14px 20px; margin-bottom:10px; border-radius:2px;}
+  .finding-card p{font-size:0.89rem; color:var(--ink-soft);}
+  .finding-card b{color:var(--navy);}
+
+  .stat-strip{display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-bottom:24px;}
+  .stat-box{background:#fff; border:1px solid var(--paper-line); border-radius:4px; padding:16px; text-align:center;}
+  .stat-box .n{font-family:'IBM Plex Mono',monospace; font-weight:700; font-size:1.4rem; color:var(--emerald); display:block;}
+  .stat-box .l{font-size:0.76rem; color:var(--ink-soft); margin-top:4px;}
+
+  .media-frame{border:1px solid var(--paper-line); border-radius:6px; overflow:hidden; background:#fff; margin-bottom:14px;}
+  .media-frame img{width:100%; display:block;}
+  .media-cap{font-family:'IBM Plex Mono',monospace; font-size:0.78rem; color:var(--ink-soft); padding:14px 4px 0;}
+
+  .disclaimer{font-size:0.78rem; color:var(--ink-soft); font-style:italic; margin-top:20px; border-top:1px dashed var(--paper-line); padding-top:16px;}
+
+  footer.site-foot{padding:28px 0; text-align:center; font-family:'IBM Plex Mono',monospace; font-size:0.75rem; color:var(--ink-soft);}
+
+  @media (max-width:640px){
+    .stat-strip{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <div class="brand">Ashif&nbsp;K.C. <span class="acct-code">FILE NO. — ACCT / VAT / 2026</span></div>
+    <a class="back-link" href="https://ashif-kc.github.io/portfolio/#education">← Full Portfolio</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="doc-label">Academic Research</span>
+    <h1>Students' Attitude About Entrepreneurship</h1>
+    <div class="org">B.Com (Finance) · Sullamussalam Science College (Autonomous), Areekode</div>
+    <div class="meta">2017 – 2020 · University of Calicut</div>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <section class="block">
+    <span class="eyebrow">Introduction</span>
+    <h2 class="sec-title">Overview</h2>
+    <div class="sec-rule"></div>
+    <p class="body-p">Entrepreneurship plays a dynamic role in economic growth, offering a route to self-employment and innovation at a time when India's formal labour market struggles to absorb its growing graduate workforce. While entrepreneurship education is now part of most university curricula, actual entrepreneurship levels among graduates remain low — raising the question of whether students hold a genuinely positive attitude toward entrepreneurship as a career path, or whether structural and attitudinal barriers continue to hold them back.</p>
+    <p class="body-p">This study set out to assess student attitudes toward entrepreneurship among college students in the Areekode area, examining the factors that shape entrepreneurial intention and the barriers that discourage it, with the aim of informing more effective entrepreneurship education and support programs.</p>
+  </section>
+
+  <section class="block">
+    <span class="eyebrow">Research Design</span>
+    <h2 class="sec-title">Objectives</h2>
+    <div class="sec-rule"></div>
+    <ul class="obj-list">
+      <li>Measure students' attitude toward entrepreneurship.</li>
+      <li>Identify the factors influencing students' entrepreneurial intention.</li>
+      <li>Examine the role society plays in shaping student attitudes toward entrepreneurship.</li>
+      <li>Study the barriers students face when considering entrepreneurship as a career.</li>
+      <li>Suggest measures to encourage entrepreneurship among students.</li>
+    </ul>
+  </section>
+
+  <section class="block">
+    <span class="eyebrow">Approach</span>
+    <h2 class="sec-title">Research Methodology</h2>
+    <div class="sec-rule"></div>
+    <p class="body-p">A descriptive research design was used, surveying 100 students in the Areekode area using purposive sampling. Both primary data (a structured questionnaire) and secondary data (journals, articles, and internet sources) were used. Data was analyzed using the Likert scale and rank-based methods, and presented through column charts, pie charts, and bar charts.</p>
+    <div class="limitation"><strong>Limitations:</strong> the study was constrained by a small, convenience-based sample and limited time, which may affect the generalizability of findings; social desirability bias in responses is also a possible factor.</div>
+  </section>
+
+  <section class="block">
+    <span class="eyebrow">Data Analysis</span>
+    <h2 class="sec-title">Key Data Highlights</h2>
+    <div class="sec-rule"></div>
+    <div class="stat-strip">
+      <div class="stat-box"><span class="n">52%</span><span class="l">chose starting own business as top post-study career choice</span></div>
+      <div class="stat-box"><span class="n">73%</span><span class="l">found starting a business "difficult" or "very difficult"</span></div>
+      <div class="stat-box"><span class="n">60%</span><span class="l">agreed entrepreneurship is a valid career option globally</span></div>
+    </div>
+    <table class="fin">
+      <tr><th>Metric</th><th>Result</th></tr>
+      <tr><td>Respondents preferring to start their own business</td><td>42% (vs. 58% preferring not to)</td></tr>
+      <tr><td>Top-ranked motivator for entrepreneurship</td><td>Entrepreneurial confidence / self-motivation</td></tr>
+      <tr><td>Top-ranked reason to start a business</td><td>Financial freedom</td></tr>
+      <tr><td>Biggest barrier reported</td><td>Lack of skill and knowledge (23%)</td></tr>
+      <tr><td>Institutions conducting entrepreneurship programs</td><td>Only 47%</td></tr>
+    </table>
+  </section>
+
+  <section class="block">
+    <span class="eyebrow">Results</span>
+    <h2 class="sec-title">Findings</h2>
+    <div class="sec-rule"></div>
+    <div class="finding-card"><p>Students place greater importance on starting their own business than on seeking a job after graduation — 52% chose entrepreneurship as their preferred path post-study, compared to 36% who chose a job.</p></div>
+    <div class="finding-card"><p><b>Self-confidence</b> emerged as the most influential factor driving entrepreneurial intent, ranked above cultural support, government schemes, and institutional support.</p></div>
+    <div class="finding-card"><p>Environmental factors (family, peers, teachers, role models) showed a fairly even split — roughly half of respondents felt influenced, half did not.</p></div>
+    <div class="finding-card"><p><b>Lack of skill and knowledge</b> was the most commonly cited barrier to engaging in entrepreneurship, ahead of financial risk and fear of competition.</p></div>
+    <div class="finding-card"><p>The majority of respondents (74%) had no prior work experience in entrepreneurship, and 58% were not currently willing to start a business despite generally positive attitudes.</p></div>
+    <div class="finding-card"><p><b>Financial freedom</b> was the top-ranked motivation for wanting to start a business, followed by the desire for independence.</p></div>
+    <div class="finding-card"><p>Only 47% of institutions had conducted any entrepreneurship-related program, despite 68% of students agreeing that their institution actively encourages independent ideas.</p></div>
+  </section>
+
+  <section class="block">
+    <span class="eyebrow">Recommendations</span>
+    <h2 class="sec-title">Suggestions</h2>
+    <div class="sec-rule"></div>
+    <ul class="obj-list">
+      <li>Provide business counseling to help students identify, evaluate, and act on business opportunities.</li>
+      <li>Offer free or subsidized working space for early-stage student businesses until they become established.</li>
+      <li>Introduce practical, short-term entrepreneurship training delivered by experienced entrepreneurs and experts.</li>
+      <li>Facilitate direct exposure to successful entrepreneurs and their success stories to build motivation and role models.</li>
+      <li>Increase media coverage of student entrepreneurship through TV, radio, print, and digital platforms.</li>
+      <li>Strengthen government-backed programs specifically supporting student entrepreneurial contributions.</li>
+    </ul>
+  </section>
+
+  <section class="block">
+    <span class="eyebrow">Conclusion</span>
+    <h2 class="sec-title">Summary</h2>
+    <div class="sec-rule"></div>
+    <p class="body-p">Students in this study demonstrated a genuinely positive attitude toward entrepreneurship, with a clear majority favoring it as a career path over traditional employment. However, this positive attitude is not yet consistently translating into action — largely due to gaps in practical skills, limited access to finance, and inadequate institutional support. Strengthening entrepreneurship education, expanding exposure to successful role models, and building targeted institutional and government support could help convert this latent interest into active entrepreneurial participation, contributing meaningfully to both individual opportunity and broader economic development.</p>
+    <p class="disclaimer">Academic Research Project, submitted to University of Calicut in partial fulfilment of B.Com (Finance), 2017–2020.</p>
+  </section>
+
+</main>
+
+<footer class="site-foot">© 2026 Ashif K.C. — All figures reconciled.</footer>
+
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ashif KC — Certified Management Accountant (CMA), USA | IMA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1B2A4A; --navy-deep:#131f38; --royal:#2E5CB8; --emerald:#0F9D58;
+    --paper:#F8F7F3; --paper-line:#E4E2D8; --ink:#232A38; --ink-soft:#5B6472;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:'Inter',sans-serif; background:var(--paper); color:var(--ink); line-height:1.6; -webkit-font-smoothing:antialiased;}
+  a{color:inherit; text-decoration:none;}
+  .wrap{max-width:900px; margin:0 auto; padding:0 32px;}
+  .mono{font-family:'IBM Plex Mono',monospace;}
+
+  header.nav{background:var(--navy); border-bottom:1px solid rgba(255,255,255,0.08);}
+  .nav-inner{display:flex; align-items:center; justify-content:space-between; max-width:900px; margin:0 auto; padding:16px 32px;}
+  .brand{color:#fff; font-family:'Fraunces',serif; font-weight:600; font-size:1.02rem;}
+  .brand .acct-code{color:var(--emerald); font-family:'IBM Plex Mono',monospace; font-size:0.68rem; display:block; letter-spacing:0.14em; opacity:0.85; margin-top:2px;}
+  .back-link{color:#C7D0E0; font-family:'IBM Plex Mono',monospace; font-size:0.78rem; border-bottom:1px solid transparent; transition:color .2s ease, border-color .2s ease;}
+  .back-link:hover{color:#fff; border-color:var(--emerald);}
+
+  .hero{background:linear-gradient(180deg, var(--navy) 0%, var(--navy-deep) 100%); color:#fff; padding:56px 0;}
+  .doc-label{font-family:'IBM Plex Mono',monospace; font-size:0.72rem; letter-spacing:0.2em; color:var(--emerald); text-transform:uppercase; margin-bottom:16px; display:block;}
+  .hero h1{font-family:'Fraunces',serif; font-weight:600; font-size:clamp(1.6rem,3.8vw,2.2rem); line-height:1.25; margin-bottom:10px;}
+  .hero .org{font-size:1rem; color:var(--emerald); font-weight:600; margin-bottom:4px;}
+  .hero .meta{font-family:'IBM Plex Mono',monospace; font-size:0.82rem; color:#9FAAC0;}
+  .status-badge{display:inline-block; margin-top:16px; background:rgba(15,157,88,0.15); border:1px solid var(--emerald); color:var(--emerald); font-family:'IBM Plex Mono',monospace; font-size:0.78rem; letter-spacing:0.05em; padding:6px 14px; border-radius:20px;}
+
+  main{padding:56px 0 90px;}
+  .eyebrow{font-family:'IBM Plex Mono',monospace; font-size:0.72rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--royal); margin-bottom:10px; display:block;}
+  h2.sec-title{font-family:'Fraunces',serif; font-weight:600; font-size:1.4rem; color:var(--navy); margin-bottom:8px;}
+  .sec-rule{height:1px; background:var(--paper-line); margin:18px 0 26px;}
+  section.block{margin-bottom:48px;}
+  p.body-p{color:var(--ink-soft); font-size:0.95rem; margin-bottom:14px; max-width:70ch;}
+
+  .card-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px;}
+  .card{background:#fff; border:1px solid var(--paper-line); border-left:3px solid var(--emerald); padding:18px 20px; border-radius:2px;}
+  .card .status{font-family:'IBM Plex Mono',monospace; font-size:0.66rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--emerald); margin-bottom:6px; display:block;}
+  .card h4{font-family:'Fraunces',serif; font-weight:600; font-size:0.96rem; color:var(--navy); margin-bottom:4px;}
+  .card p{font-size:0.83rem; color:var(--ink-soft);}
+
+  .part-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:16px;}
+  .part-card{background:#fff; border:1px solid var(--paper-line); border-radius:6px; padding:20px 22px;}
+  .part-card .num{font-family:'IBM Plex Mono',monospace; font-size:0.72rem; color:var(--royal); letter-spacing:0.06em; margin-bottom:8px; display:block;}
+  .part-card h4{font-family:'Fraunces',serif; font-size:1rem; color:var(--navy); margin-bottom:8px;}
+  .part-card ul{padding-left:18px; color:var(--ink-soft); font-size:0.85rem;}
+  .part-card li{margin-bottom:4px;}
+
+  .pending-box{background:#fff; border:1px dashed var(--paper-line); border-radius:6px; padding:24px 28px; text-align:center;}
+  .pending-box p{color:var(--ink-soft); font-size:0.9rem;}
+
+  footer.site-foot{padding:28px 0; text-align:center; font-family:'IBM Plex Mono',monospace; font-size:0.75rem; color:var(--ink-soft);}
+
+  @media (max-width:640px){
+    .card-grid, .part-grid{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <div class="brand">Ashif&nbsp;K.C. <span class="acct-code">FILE NO. — ACCT / VAT / 2026</span></div>
+    <a class="back-link" href="https://ashif-kc.github.io/portfolio/#certifications">← Full Portfolio</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="doc-label">License &amp; Certification</span>
+    <h1>Certified Management Accountant (CMA) — USA</h1>
+    <div class="org">Institute of Management Accountants (IMA)</div>
+    <div class="meta">Credential ID 10436472</div>
+    <span class="status-badge">● IN PROGRESS</span>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <section class="block">
+    <span class="eyebrow">Summary</span>
+    <h2 class="sec-title">Credential Details</h2>
+    <div class="sec-rule"></div>
+    <div class="card-grid">
+      <div class="card">
+        <span class="status">Issuer</span>
+        <h4>IMA</h4>
+        <p>Institute of Management Accountants</p>
+      </div>
+      <div class="card">
+        <span class="status">Status</span>
+        <h4>In Progress</h4>
+        <p>Actively pursuing certification</p>
+      </div>
+      <div class="card">
+        <span class="status">Credential ID</span>
+        <h4>10436472</h4>
+        <p>IMA Member Record</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <span class="eyebrow">Overview</span>
+    <h2 class="sec-title">What CMA Represents</h2>
+    <div class="sec-rule"></div>
+    <p class="body-p">The Certified Management Accountant (CMA) is a globally recognized credential issued by the Institute of Management Accountants (IMA), focused on management accounting and financial management skills essential to business decision-making — spanning financial planning, analysis, control, decision support, and professional ethics. It's widely regarded as a benchmark for finance professionals aiming to move beyond compliance-focused accounting into strategic financial leadership.</p>
+  </section>
+
+  <section class="block">
+    <span class="eyebrow">Structure</span>
+    <h2 class="sec-title">Exam Parts</h2>
+    <div class="sec-rule"></div>
+    <div class="part-grid">
+      <div class="part-card">
+        <span class="num">PART 1</span>
+        <h4>Financial Planning, Performance &amp; Analytics</h4>
+        <ul>
+          <li>External financial reporting decisions</li>
+          <li>Planning, budgeting &amp; forecasting</li>
+          <li>Performance management</li>
+          <li>Cost management</li>
+          <li>Internal controls</li>
+          <li>Technology &amp; analytics</li>
+        </ul>
+      </div>
+      <div class="part-card">
+        <span class="num">PART 2</span>
+        <h4>Strategic Financial Management</h4>
+        <ul>
+          <li>Financial statement analysis</li>
+          <li>Corporate finance</li>
+          <li>Decision analysis</li>
+          <li>Risk management</li>
+          <li>Investment decisions</li>
+          <li>Professional ethics</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <span class="eyebrow">Status</span>
+    <h2 class="sec-title">Certificate</h2>
+    <div class="sec-rule"></div>
+    <div class="pending-box">
+      <p>This certification is currently in progress. The completion certificate will be added here once issued by IMA.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">© 2026 Ashif K.C. — All figures reconciled.</footer>
+
+</body>
+</html>
